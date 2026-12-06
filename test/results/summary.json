@@ -1,0 +1,575 @@
+{
+  "generation": {
+    "sessions": 5,
+    "questions": 10,
+    "checks": {
+      "non_empty": 10,
+      "length_ok": 10,
+      "no_backslash": 10,
+      "concepts_in_whitelist": 10,
+      "not_repeated": 10
+    },
+    "planner_origin": {
+      "llm": 10
+    },
+    "recommendation_origin": {
+      "llm": 10
+    },
+    "question_length": {
+      "n": 10,
+      "p50": 152.5,
+      "p95": 193.0,
+      "mean": 153.7,
+      "min": 119,
+      "max": 202
+    },
+    "explanation_chars": {
+      "n": 10,
+      "p50": 715.5,
+      "p95": 787.5,
+      "mean": 713.0,
+      "min": 643,
+      "max": 810
+    },
+    "key_points": {
+      "n": 10,
+      "p50": 5.0,
+      "p95": 5.0,
+      "mean": 5.0,
+      "min": 5,
+      "max": 5
+    },
+    "primary_concepts": [
+      "色"
+    ]
+  },
+  "evaluation": {
+    "n": 10,
+    "confusion": {
+      "weak": {
+        "partially_correct": 3,
+        "incorrect": 1,
+        "unknown": 1
+      },
+      "mastered": {
+        "correct": 5
+      }
+    },
+    "decisions": {
+      "continue": 10
+    },
+    "llm_proposals": {
+      "continue": 10
+    },
+    "records": [
+      {
+        "profile": "weak",
+        "result": "partially_correct",
+        "response_score": 0.5,
+        "mastery_before": 0.004013757057378641,
+        "mastery_after": 0.004748794904670295
+      },
+      {
+        "profile": "mastered",
+        "result": "correct",
+        "response_score": 1.0,
+        "mastery_before": 0.004748794904670295,
+        "mastery_after": 0.012111778323717057
+      },
+      {
+        "profile": "weak",
+        "result": "partially_correct",
+        "response_score": 0.5,
+        "mastery_before": 0.004013757057378641,
+        "mastery_after": 0.004748794904670295
+      },
+      {
+        "profile": "mastered",
+        "result": "correct",
+        "response_score": 1.0,
+        "mastery_before": 0.004748794904670295,
+        "mastery_after": 0.012111778323717057
+      },
+      {
+        "profile": "weak",
+        "result": "incorrect",
+        "response_score": 0.0,
+        "mastery_before": 0.004013757057378641,
+        "mastery_after": 0.0013868854857685773
+      },
+      {
+        "profile": "mastered",
+        "result": "correct",
+        "response_score": 1.0,
+        "mastery_before": 0.0013868854857685773,
+        "mastery_after": 0.004075459641592409
+      },
+      {
+        "profile": "weak",
+        "result": "unknown",
+        "response_score": null,
+        "mastery_before": null,
+        "mastery_after": null
+      },
+      {
+        "profile": "mastered",
+        "result": "correct",
+        "response_score": 1.0,
+        "mastery_before": 0.004013757057378641,
+        "mastery_after": 0.010361226233979438
+      },
+      {
+        "profile": "weak",
+        "result": "partially_correct",
+        "response_score": 0.5,
+        "mastery_before": 0.004013757057378641,
+        "mastery_after": 0.004748794904670295
+      },
+      {
+        "profile": "mastered",
+        "result": "correct",
+        "response_score": 1.0,
+        "mastery_before": 0.004748794904670295,
+        "mastery_after": 0.012111778323717057
+      }
+    ]
+  },
+  "timings_in_process": {
+    "context": {
+      "n": 5,
+      "p50": 2.918686700053513,
+      "p95": 3.2266350403428077,
+      "mean": 2.9230160001665353,
+      "min": 2.6750396001152694,
+      "max": 3.303506000433117
+    },
+    "cycle1_generation": {
+      "n": 5,
+      "p50": 23.343922100029886,
+      "p95": 50.65783371971919,
+      "mean": 29.72302083997056,
+      "min": 16.936564200092107,
+      "max": 56.07372749969363
+    },
+    "cycle1_simulator": {
+      "n": 5,
+      "p50": 4.917741199955344,
+      "p95": 9.152226119767874,
+      "mean": 5.212760620005429,
+      "min": 2.109485600143671,
+      "max": 9.623682299628854
+    },
+    "cycle1_evaluation_and_next": {
+      "n": 5,
+      "p50": 25.889748599845916,
+      "p95": 47.95999515987933,
+      "mean": 31.35390583993867,
+      "min": 24.217291899956763,
+      "max": 52.950766699854285
+    },
+    "cycle2_simulator": {
+      "n": 5,
+      "p50": 1.9638800998218358,
+      "p95": 7.209725020267069,
+      "mean": 3.364457600004971,
+      "min": 1.8918082998134196,
+      "max": 8.329220900312066
+    },
+    "cycle2_evaluation_and_next": {
+      "n": 5,
+      "p50": 29.754217299632728,
+      "p95": 39.15708739981055,
+      "mean": 28.13745107986033,
+      "min": 9.742892799898982,
+      "max": 40.25220699980855
+    }
+  },
+  "bkt_checks": {
+    "engine_equals_reference": true,
+    "score_monotonicity": true,
+    "partial_answer_neutral": true,
+    "invalid_inputs_rejected": true,
+    "notebook_after_correct": true,
+    "notebook_after_incorrect": true,
+    "memory_persistence_idempotent": true
+  },
+  "adaptation": {
+    "priority_shift": {
+      "concept_a": "K_色_物理学",
+      "concept_b": "K_焦面_物理学",
+      "steps": [
+        {
+          "step": "session 1",
+          "a": 0.2,
+          "b": 0.3,
+          "primary": "色",
+          "generated_by": "llm"
+        },
+        {
+          "step": "correct answer on A",
+          "a": 0.37672129445677505,
+          "b": 0.3
+        },
+        {
+          "step": "session 2",
+          "a": 0.37672129445677505,
+          "b": 0.3,
+          "primary": "焦面",
+          "generated_by": "llm"
+        }
+      ]
+    },
+    "continuous": {
+      "concept_a": "K_色_物理学",
+      "concept_b": "K_焦面_物理学",
+      "steps": [
+        {
+          "step": "session 1",
+          "a": 0.2,
+          "b": 0.25,
+          "primary": "色",
+          "expected": "色",
+          "generated_by": "llm"
+        },
+        {
+          "step": "session 2 (after correct on A)",
+          "a": 0.37672129445677505,
+          "b": 0.25,
+          "primary": "焦面",
+          "expected": "焦面",
+          "generated_by": "llm"
+        },
+        {
+          "step": "session 3 (after correct on B)",
+          "a": 0.37672129445677505,
+          "b": 0.4461814029057815,
+          "primary": "色",
+          "expected": "色",
+          "generated_by": "llm"
+        },
+        {
+          "step": "session 4 (after incorrect on primary of session 3)",
+          "a": 0.08947463977455386,
+          "b": 0.4461814029057815,
+          "primary": "色",
+          "expected": "色",
+          "generated_by": "llm"
+        }
+      ]
+    }
+  },
+  "api": {
+    "passed": 11,
+    "total": 11,
+    "records": [
+      {
+        "id": "T01",
+        "name": "Création et consultation d'une session",
+        "expected": "201 + awaiting_answer + champs présents ; GET 200 identique",
+        "observed": {
+          "create_status": 201,
+          "status": "awaiting_answer",
+          "cycle": 0,
+          "question_length": 150,
+          "explanation_status": "success",
+          "recommendations": 1,
+          "get_status": 200,
+          "get_session_status": "awaiting_answer"
+        },
+        "passed": true
+      },
+      {
+        "id": "T07",
+        "name": "Traitement d'un événement valide",
+        "expected": "200, cycle 0 -> 1, évaluation réussie de la question posée",
+        "observed": {
+          "status_code": 200,
+          "cycle": 1,
+          "evaluation_status": "success",
+          "result": "incorrect",
+          "evaluated_question_matches": true,
+          "decision": "continue",
+          "decision_reason": "weak_concepts_remaining",
+          "mastery": 0.0013868854857685773
+        },
+        "passed": true
+      },
+      {
+        "id": "T08",
+        "name": "Événement dupliqué (même identifiant, même contenu)",
+        "expected": "200, corps identique au premier traitement, cycle inchangé",
+        "observed": {
+          "status_code": 200,
+          "identical_body": true,
+          "cycle_after_replay": 1
+        },
+        "passed": true
+      },
+      {
+        "id": "T09",
+        "name": "Réutilisation conflictuelle d'un identifiant",
+        "expected": "409, cycle inchangé",
+        "observed": {
+          "status_code": 409,
+          "detail": "event_id was reused with different event data.",
+          "cycle_after": 1
+        },
+        "passed": true
+      },
+      {
+        "id": "T10",
+        "name": "Sessions inexistantes",
+        "expected": "404 (événement, consultation, réponse directe)",
+        "observed": {
+          "event": 404,
+          "get": 404,
+          "direct_response": 404
+        },
+        "passed": true
+      },
+      {
+        "id": "T11",
+        "name": "Sessions non disponibles (terminée)",
+        "expected": "2e réponse -> completed (max_cycles_reached) ; réponse directe 410 ; événement 409",
+        "observed": {
+          "second_answer_status": 200,
+          "session_status": "completed",
+          "cycle": 2,
+          "decision_reason": "max_cycles_reached",
+          "direct_response": 410,
+          "event_on_completed": 409
+        },
+        "passed": true
+      },
+      {
+        "id": "T12",
+        "name": "Vérification de l'identité de l'apprenant",
+        "expected": "422, session toujours en attente au cycle 0",
+        "observed": {
+          "status_code": 422,
+          "detail": "student_id does not match the session.",
+          "session_status": "awaiting_answer",
+          "cycle": 0
+        },
+        "passed": true
+      },
+      {
+        "id": "T13a",
+        "name": "5 événements distincts simultanés sur une même session",
+        "expected": "exactement 1 x 200 et 4 x 409 ; cycle 0 -> 1",
+        "observed": {
+          "status_codes": [
+            200,
+            409,
+            409,
+            409,
+            409
+          ],
+          "cycle_after": 1
+        },
+        "passed": true
+      },
+      {
+        "id": "T13b",
+        "name": "5 copies simultanées du même événement",
+        "expected": "au moins 1 x 200, les autres 409 (en cours) ou 200 (cache) avec corps identique ; une seule évaluation (cycle 0 -> 1)",
+        "observed": {
+          "status_codes": [
+            200,
+            409,
+            409,
+            409,
+            409
+          ],
+          "identical_200_bodies": true,
+          "cycle_after": 1
+        },
+        "passed": true
+      },
+      {
+        "id": "T13c",
+        "name": "Événement périmé (réponse à la question d'un cycle passé)",
+        "expected": "409 « stale event », session inchangée",
+        "observed": {
+          "status_code": 409,
+          "detail": "Stale event: it answers the question of cycle 0, but the session is at cycle 1.",
+          "cycle_before": 1,
+          "cycle_after": 1,
+          "status_after": "awaiting_answer"
+        },
+        "passed": true
+      },
+      {
+        "id": "T15",
+        "name": "Validation des entrées",
+        "expected": "422 (champ inconnu, réponse vide, type inconnu, cycle absent, identifiant vide) ; 404 (apprenant sans contexte)",
+        "observed": {
+          "extra_field": 422,
+          "blank_answer": 422,
+          "unknown_event_type": 422,
+          "missing_cycle": 422,
+          "blank_student_id": 422,
+          "unknown_student": 404
+        },
+        "passed": true
+      }
+    ]
+  },
+  "latency_serial": {
+    "create_session": {
+      "n": 10,
+      "p50": 25.495185899781063,
+      "p95": 30.732733120047488,
+      "mean": 24.560183299938217,
+      "min": 16.49614530010149,
+      "max": 31.64104750007391,
+      "excluded_samples": []
+    },
+    "process_event": {
+      "n": 9,
+      "p50": 34.822746499907225,
+      "p95": 40.428633599914605,
+      "mean": 32.091383766641634,
+      "min": 23.00610869983211,
+      "max": 43.427649199962616,
+      "excluded_samples": [
+        17.152522100135684
+      ]
+    },
+    "replay_event": {
+      "n": 10,
+      "p50": 0.1024120997171849,
+      "p95": 0.18453243994154042,
+      "mean": 0.11573340008035302,
+      "min": 0.08770589996129274,
+      "max": 0.2254116996191442,
+      "excluded_samples": []
+    }
+  },
+  "junit_unit_integration": {
+    "tests": 34,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 2,
+    "time_s": 10.727
+  },
+  "junit_api_campaign": {
+    "tests": 11,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "time_s": 197.273
+  },
+  "defects": [
+    {
+      "id": "D1",
+      "found_by": "T13a (test/campaign/test_api_campaign.py)",
+      "scenario": "5 distinct question_answered events sent simultaneously to the same session (LEARNING_MAX_CYCLES=2)",
+      "expected": "exactly 1 x 200 and 4 x 409, cycle 0 -> 1",
+      "observed_before_fix": {
+        "status_codes": [
+          200,
+          200,
+          409,
+          409,
+          409
+        ],
+        "cycle_after": 2,
+        "client_seconds": [
+          21.529,
+          30.752,
+          30.514,
+          30.772,
+          30.872
+        ]
+      },
+      "root_cause": "The session lock serialises the events, but after the first answer is evaluated the session waits for the NEXT question; the second queued event is then accepted and its answer is applied to a question it was not written for. Events did not identify the question they answer.",
+      "fix": "payload.cycle made mandatory; the handler rejects an event whose cycle differs from the session cycle (StaleEventError -> HTTP 409).",
+      "verified_by": [
+        "T13a (1 x 200, 4 x 409, cycle 0 -> 1)",
+        "T13c (stale event -> 409)",
+        "T15 (missing cycle -> 422)"
+      ]
+    }
+  ],
+  "environment": {
+    "runtime": {
+      "python": "3.11.0",
+      "platform": "Windows-10-10.0.19045-SP0",
+      "timestamp": "2026-10-25 18:48:29"
+    },
+    "packages": {
+      "fastapi": "0.143.0",
+      "uvicorn": "0.54.0",
+      "pydantic": "2.13.5",
+      "langgraph": "1.2.12",
+      "langgraph-checkpoint-postgres": "3.1.2",
+      "neo4j": "6.3.1",
+      "psycopg": "3.3.6",
+      "openai": "3.20.0",
+      "numpy": "2.4.6",
+      "requests": "2.34.2",
+      "httpx": "0.28.1",
+      "pytest": "9.1.1"
+    },
+    "postgres": {
+      "version": "18.4"
+    },
+    "neo4j": {
+      "version": "2026.08.1",
+      "edition": "enterprise",
+      "node_counts": {
+        "Concept": 644462,
+        "Problem": 19983,
+        "Course": 3781,
+        "Resource": 271043,
+        "LearnerState": 22127
+      },
+      "relationship_counts": {
+        "PREREQUISITE_OF": 1425,
+        "HAS_CONCEPT": 29141,
+        "COVERS": 451078,
+        "HAS_RESOURCE": 271043
+      },
+      "learner_profile": {
+        "student_id": "U_1005897",
+        "concepts": 8,
+        "weak_070": 3,
+        "low": 2,
+        "developing": 1,
+        "mastered": 5,
+        "min_mastery": 0.004013757057378641,
+        "max_mastery": 0.9112011493468197
+      },
+      "learner_weak_concepts": [
+        {
+          "concept_id": "K_色_物理学",
+          "mastery": 0.004013757057378641
+        },
+        {
+          "concept_id": "K_焦面_物理学",
+          "mastery": 0.4790915557997326
+        },
+        {
+          "concept_id": "K_谱_物理学",
+          "mastery": 0.6368560026182682
+        }
+      ]
+    },
+    "llm": {
+      "provider": "OpenRouter",
+      "model": "openai/gpt-oss-120b",
+      "temperature_default": 0.2,
+      "max_tokens_default": 2000,
+      "timeout_s": 90,
+      "client_retries": 2
+    },
+    "policy": {
+      "LEARNING_MAX_CYCLES": "5 (default)",
+      "LEARNING_MASTERY_THRESHOLD": "0.80 (default)",
+      "graphrag_threshold": 0.7,
+      "problems_per_concept": 3
+    },
+    "learner_state_store": "memory"
+  }
+}

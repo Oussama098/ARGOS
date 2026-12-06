@@ -1,0 +1,72 @@
+{
+  "runtime": {
+    "python": "3.11.0",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "timestamp": "2026-11-16 19:16:16"
+  },
+  "scenarios": {
+    "priority_shift": {
+      "concept_a": "K_色_物理学",
+      "concept_b": "K_焦面_物理学",
+      "steps": [
+        {
+          "step": "session 1",
+          "a": 0.2,
+          "b": 0.3,
+          "primary": "色",
+          "generated_by": "llm"
+        },
+        {
+          "step": "correct answer on A",
+          "a": 0.37672129445677505,
+          "b": 0.3
+        },
+        {
+          "step": "session 2",
+          "a": 0.37672129445677505,
+          "b": 0.3,
+          "primary": "焦面",
+          "generated_by": "llm"
+        }
+      ]
+    },
+    "continuous": {
+      "concept_a": "K_色_物理学",
+      "concept_b": "K_焦面_物理学",
+      "steps": [
+        {
+          "step": "session 1",
+          "a": 0.2,
+          "b": 0.25,
+          "primary": "色",
+          "expected": "色",
+          "generated_by": "llm"
+        },
+        {
+          "step": "session 2 (after correct on A)",
+          "a": 0.37672129445677505,
+          "b": 0.25,
+          "primary": "焦面",
+          "expected": "焦面",
+          "generated_by": "llm"
+        },
+        {
+          "step": "session 3 (after correct on B)",
+          "a": 0.37672129445677505,
+          "b": 0.4461814029057815,
+          "primary": "色",
+          "expected": "色",
+          "generated_by": "llm"
+        },
+        {
+          "step": "session 4 (after incorrect on primary of session 3)",
+          "a": 0.08947463977455386,
+          "b": 0.4461814029057815,
+          "primary": "色",
+          "expected": "色",
+          "generated_by": "llm"
+        }
+      ]
+    }
+  }
+}

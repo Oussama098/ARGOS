@@ -1,0 +1,682 @@
+[EVALUATOR] LEARNER_STATE_STORE=memory: BKT updates are kept in memory (Neo4j is not modified).
+
+######## SESSION 1/1 ########
+
+======================================================================
+PLANNER LEARNER STATE
+======================================================================
+{
+  "source": "BKT"
+}
+======================================================================
+
+======================================================================
+PLANNER CONCEPTS BEFORE PRIORITY
+======================================================================
+concept=色 | id=K_色_物理学 | mastery=0.004013757057378641
+concept=焦面 | id=K_焦面_物理学 | mastery=0.4790915557997326
+concept=谱 | id=K_谱_物理学 | mastery=0.6368560026182682
+======================================================================
+
+===== PLANNER PROBLEM SELECTION DEBUG =====
+concept=色 | concept_id=K_色_物理学 | mastery=0.004013757057378641 | problems_count=3 | problem_ids=['Pm_592047', 'Pm_3466782', 'Pm_488616']
+concept=焦面 | concept_id=K_焦面_物理学 | mastery=0.4790915557997326 | problems_count=1 | problem_ids=['Pm_3466799']
+concept=谱 | concept_id=K_谱_物理学 | mastery=0.6368560026182682 | problems_count=3 | problem_ids=['Pm_3466805', 'Pm_3466802', 'Pm_3466804']
+priority_concepts = ['色', '焦面', '谱']
+primary_concept = 色
+concepts_tied = False
+===========================================
+
+PLANNER SELECTED PROBLEMS = ['Pm_592047']
+
+
+======================================================================
+RAW PLANNER RESPONSE
+======================================================================
+{
+  "priority_concepts": ["色", "焦面", "谱"],
+  "primary_concept": "色",
+  "learning_objective": "Develop a foundational understanding of the physical nature of color, including how light interacts with matter to produce perceived colors, and apply this knowledge to explain everyday phenomena such as the whiteness of clouds.",
+  "pedagogical_strategy": "Use a blended approach combining concise conceptual mini‑lectures, visual simulations of light scattering, guided inquiry with the selected problem, and immediate feedback through short quizzes to reinforce key ideas.",
+  "selected_problems": ["Pm_592047"],
+  "justification": "The learner’s mastery of the color concept is only 0.4%, placing it far below proficiency. System priority ranks color first, and the chosen problem directly targets a common application, making it an effective entry point to raise mastery before progressing to related concepts."
+}
+======================================================================
+
+======================================================================
+PLANNER RESPONSE REPR
+======================================================================
+'{\n  "priority_concepts": ["色", "焦面", "谱"],\n  "primary_concept": "色",\n  "learning_objective": "Develop a foundational understanding of the physical nature of color, including how light interacts with matter to produce perceived colors, and apply this knowledge to explain everyday phenomena such as the whiteness of clouds.",\n  "pedagogical_strategy": "Use a blended approach combining concise conceptual mini‑lectures, visual simulations of light scattering, guided inquiry with the selected problem, and immediate feedback through short quizzes to reinforce key ideas.",\n  "selected_problems": ["Pm_592047"],\n  "justification": "The learner’s mastery of the color concept is only 0.4%, placing it far below proficiency. System priority ranks color first, and the chosen problem directly targets a common application, making it an effective entry point to raise mastery before progressing to related concepts."\n}'
+======================================================================
+
+======================================================================
+PLANNER PARSED DATA
+======================================================================
+{
+  "priority_concepts": [
+    "色",
+    "焦面",
+    "谱"
+  ],
+  "primary_concept": "色",
+  "learning_objective": "Develop a foundational understanding of the physical nature of color, including how light interacts with matter to produce perceived colors, and apply this knowledge to explain everyday phenomena such as the whiteness of clouds.",
+  "pedagogical_strategy": "Use a blended approach combining concise conceptual mini‑lectures, visual simulations of light scattering, guided inquiry with the selected problem, and immediate feedback through short quizzes to reinforce key ideas.",
+  "selected_problems": [
+    "Pm_592047"
+  ],
+  "justification": "The learner’s mastery of the color concept is only 0.4%, placing it far below proficiency. System priority ranks color first, and the chosen problem directly targets a common application, making it an effective entry point to raise mastery before progressing to related concepts."
+}
+======================================================================
+
+======================================================================
+PLANNER REQUIRED FIELD CHECK
+======================================================================
+priority_concepts: PRESENT
+primary_concept: PRESENT
+learning_objective: PRESENT
+pedagogical_strategy: PRESENT
+selected_problems: PRESENT
+justification: PRESENT
+======================================================================
+
+
+======================================================================
+PLANNER VALIDATED OUTPUT
+======================================================================
+{
+  "status": "success",
+  "student_id": "U_1005897",
+  "priority_concepts": [
+    "色",
+    "焦面",
+    "谱"
+  ],
+  "primary_concept": "色",
+  "learning_objective": "Develop a foundational understanding of the physical nature of color, including how light interacts with matter to produce perceived colors, and apply this knowledge to explain everyday phenomena such as the whiteness of clouds.",
+  "pedagogical_strategy": "Use a blended approach combining concise conceptual mini‑lectures, visual simulations of light scattering, guided inquiry with the selected problem, and immediate feedback through short quizzes to reinforce key ideas.",
+  "selected_problems": [
+    "Pm_592047"
+  ],
+  "justification": "The learner’s mastery of the color concept is only 0.4%, placing it far below proficiency. System priority ranks color first, and the chosen problem directly targets a common application, making it an effective entry point to raise mastery before progressing to related concepts."
+}
+======================================================================
+
+TUTOR CURRENT CYCLE BKT TARGET: K_色_物理学
+
+======================================================================
+RAW NVIDIA NIM TUTOR RESPONSE
+======================================================================
+{
+  "concepts": ["色", "焦面", "谱"],
+  "explanation": "Color is the brain's interpretation of the wavelengths of light that reach the eye. Sunlight contains the full visible spectrum, a continuous range of wavelengths. When light encounters particles, it is scattered; the scattering pattern depends on particle size relative to the wavelength. Cloud droplets are much larger than visible wavelengths, so they scatter all wavelengths almost equally (non‑selective or Mie scattering). Because all colors are mixed together in roughly equal amounts, the combined light is perceived as white. This explains why clouds, despite being made of water, appear white under normal daylight.",
+  "key_points": [
+    "Color perception results from the wavelengths of light that enter the eye.",
+    "The visible spectrum is a continuous band of wavelengths from violet to red.",
+    "Scattering of light by particles depends on the particle size compared to the wavelength.",
+    "Large droplets in clouds scatter all visible wavelengths similarly, producing non‑selective scattering.",
+    "When all wavelengths are mixed equally, the eye perceives the light as white."
+  ],
+  "learning_check_question": "Explain why the non‑selective scattering of sunlight by cloud droplets leads to a white appearance instead of a colored one."
+}
+======================================================================
+
+TUTOR VALIDATED OUTPUT
+======================================================================
+{
+  "concepts": [
+    "色",
+    "焦面",
+    "谱"
+  ],
+  "explanation": "Color is the brain's interpretation of the wavelengths of light that reach the eye. Sunlight contains the full visible spectrum, a continuous range of wavelengths. When light encounters particles, it is scattered; the scattering pattern depends on particle size relative to the wavelength. Cloud droplets are much larger than visible wavelengths, so they scatter all wavelengths almost equally (non‑selective or Mie scattering). Because all colors are mixed together in roughly equal amounts, the combined light is perceived as white. This explains why clouds, despite being made of water, appear white under normal daylight.",
+  "key_points": [
+    "Color perception results from the wavelengths of light that enter the eye.",
+    "The visible spectrum is a continuous band of wavelengths from violet to red.",
+    "Scattering of light by particles depends on the particle size compared to the wavelength.",
+    "Large droplets in clouds scatter all visible wavelengths similarly, producing non‑selective scattering.",
+    "When all wavelengths are mixed equally, the eye perceives the light as white."
+  ],
+  "learning_check_question": "Explain why the non‑selective scattering of sunlight by cloud droplets leads to a white appearance instead of a colored one."
+}
+======================================================================
+
+----------------------------------------------------------------------
+LEARNER INTERACTION
+----------------------------------------------------------------------
+Current question:
+Explain why the non‑selective scattering of sunlight by cloud droplets leads to a white appearance instead of a colored one.
+----------------------------------------------------------------------
+
+----------------------------------------------------------------------
+LEARNER INTERACTION
+----------------------------------------------------------------------
+Current question:
+Explain why the non‑selective scattering of sunlight by cloud droplets leads to a white appearance instead of a colored one.
+----------------------------------------------------------------------
+Learner answer received:
+The cloud looks white because the droplets act like tiny mirrors that just reflect the sun’s light straight back, and since sunlight is already white, the reflected light makes the cloud appear white.
+Question being evaluated:
+Explain why the non‑selective scattering of sunlight by cloud droplets leads to a white appearance instead of a colored one.
+Learner answer:
+The cloud looks white because the droplets act like tiny mirrors that just reflect the sun’s light straight back, and since sunlight is already white, the reflected light makes the cloud appear white.
+
+============================================================
+EVALUATOR AGENT
+============================================================
+
+Evaluator LLM attempt 1/2
+
+RAW EVALUATOR RESPONSE:
+{
+  "result": "partially_correct",
+  "explanation": "The learner correctly notes that sunlight is white and that the cloud appears white, but incorrectly describes cloud droplets as tiny mirrors that reflect light straight back instead of explaining non‑selective (Mie) scattering that diffusely redirects all wavelengths equally.",
+  "feedback": "You are on the right track by recognizing that the cloud looks white because the incoming sunlight is white. However, cloud droplets do not act like tiny mirrors; they scatter light in many directions (non‑selective or Mie scattering). This scattering treats all visible wavelengths similarly, so the combined scattered light remains white. Remember to emphasize the diffuse, wavelength‑independent scattering rather than specular reflection.",
+  "evidence": {
+    "question": "Explain why the non‑selective scattering of sunlight by cloud droplets leads to a white appearance instead of a colored one.",
+    "learner_answer": "The cloud looks white because the droplets act like tiny mirrors that just reflect the sun’s light straight back, and since sunlight is already white, the reflected light makes the cloud appear white."
+  },
+  "next_step": "continue"
+}
+
+EVALUATION RESULT:
+{
+  "result": "partially_correct",
+  "explanation": "The learner correctly notes that sunlight is white and that the cloud appears white, but incorrectly describes cloud droplets as tiny mirrors that reflect light straight back instead of explaining non‑selective (Mie) scattering that diffusely redirects all wavelengths equally.",
+  "feedback": "You are on the right track by recognizing that the cloud looks white because the incoming sunlight is white. However, cloud droplets do not act like tiny mirrors; they scatter light in many directions (non‑selective or Mie scattering). This scattering treats all visible wavelengths similarly, so the combined scattered light remains white. Remember to emphasize the diffuse, wavelength‑independent scattering rather than specular reflection.",
+  "evidence": {
+    "question": "Explain why the non‑selective scattering of sunlight by cloud droplets leads to a white appearance instead of a colored one.",
+    "learner_answer": "The cloud looks white because the droplets act like tiny mirrors that just reflect the sun’s light straight back, and since sunlight is already white, the reflected light makes the cloud appear white."
+  },
+  "next_step": "continue",
+  "status": "success"
+}
+
+================ NEO4J PERSISTENCE ================
+STUDENT ID: U_1005897
+CONCEPT ID: K_色_物理学
+MASTERY PERSISTED: 0.004748794904670295
+LEVEL PERSISTED: low
+====================================================
+
+
+================ BKT UPDATE ================
+CONCEPT: 色
+CONCEPT ID: K_色_物理学
+RESPONSE: 0.5
+MASTERY BEFORE: 0.004013757057378641
+POSTERIOR MASTERY: 0.004013757057378641
+MASTERY AFTER: 0.004748794904670295
+LEVEL: low
+NEO4J PERSISTED: True
+============================================
+
+
+============================================================
+EVALUATOR COMPLETED
+============================================================
+EVALUATION: partially_correct
+NEXT STEP: continue
+COMPLETED ADAPTIVE CYCLE: 1
+CURRENT CONCEPT ID: K_色_物理学
+NEO4J PERSISTENCE: True
+============================================================
+
+
+======================================================================
+LANGGRAPH ROUTER
+======================================================================
+next_step from state:
+continue
+Completed adaptive cycles:
+1
+Routing decision:
+Evaluator → Sync Learner Context
+Starting another adaptive learning cycle...
+
+======================================================================
+LEARNER CONTEXT SYNCHRONIZATION
+======================================================================
+K_色_物理学: 0.004748794904670295
+
+Updated GraphRAG context:
+K_色_物理学: 0.004748794904670295
+K_焦面_物理学: 0.4790915557997326
+K_谱_物理学: 0.6368560026182682
+======================================================================
+
+======================================================================
+PLANNER LEARNER STATE
+======================================================================
+{
+  "source": "BKT",
+  "concepts": {
+    "K_色_物理学": {
+      "concept_id": "K_色_物理学",
+      "concept": "色",
+      "mastery": 0.004748794904670295,
+      "mastery_percentage": 0.47,
+      "level": "low"
+    }
+  },
+  "last_bkt_update": {
+    "concept_id": "K_色_物理学",
+    "concept": "色",
+    "result": "partially_correct",
+    "response": 0.5,
+    "mastery_before": 0.004013757057378641,
+    "posterior_mastery": 0.004013757057378641,
+    "mastery_after": 0.004748794904670295,
+    "level_before": "low",
+    "level_after": "low",
+    "update_key": "campaign-6cd5ea0c-3ea8-45c9-9701-755cd96bd823:0:K_色_物理学",
+    "idempotent_replay": false,
+    "neo4j_persisted": true,
+    "neo4j_mastery": 0.004748794904670295
+  }
+}
+======================================================================
+
+======================================================================
+PLANNER CONCEPTS BEFORE PRIORITY
+======================================================================
+concept=色 | id=K_色_物理学 | mastery=0.004748794904670295
+concept=焦面 | id=K_焦面_物理学 | mastery=0.4790915557997326
+concept=谱 | id=K_谱_物理学 | mastery=0.6368560026182682
+======================================================================
+
+===== PLANNER PROBLEM SELECTION DEBUG =====
+concept=色 | concept_id=K_色_物理学 | mastery=0.004748794904670295 | problems_count=3 | problem_ids=['Pm_592047', 'Pm_3466782', 'Pm_488616']
+concept=焦面 | concept_id=K_焦面_物理学 | mastery=0.4790915557997326 | problems_count=1 | problem_ids=['Pm_3466799']
+concept=谱 | concept_id=K_谱_物理学 | mastery=0.6368560026182682 | problems_count=3 | problem_ids=['Pm_3466805', 'Pm_3466802', 'Pm_3466804']
+priority_concepts = ['色', '焦面', '谱']
+primary_concept = 色
+concepts_tied = False
+===========================================
+
+PLANNER SELECTED PROBLEMS = ['Pm_592047']
+
+
+======================================================================
+RAW PLANNER RESPONSE
+======================================================================
+{
+  "priority_concepts": ["色", "焦面", "谱"],
+  "primary_concept": "色",
+  "learning_objective": "Raise the learner's mastery of the Color (色) concept from 0.47% to at least 70% by developing a solid physical understanding of why objects such as clouds appear white and applying that knowledge to related questions.",
+  "pedagogical_strategy": "1. Deliver a concise micro‑lecture on light scattering and color perception. 2. Use interactive visual simulations to illustrate why clouds look white. 3. Conduct guided problem solving with the selected problem Pm_592047, providing immediate feedback and error analysis. 4. Follow up with short, spaced‑repetition quizzes on key points. 5. Summarize with a quick‑write reflection to consolidate learning.",
+  "selected_problems": ["Pm_592047"],
+  "justification": "The learner's mastery of Color is extremely low (0.47%) compared to the other concepts, making it the most urgent target. System priority and primary concept both identify Color as the focus. The chosen problem directly assesses the core misconception about cloud color, offering a diagnostic entry point. Improving this concept will lay a stronger foundation for the subsequent focal plane and spectrum topics."
+}
+======================================================================
+
+======================================================================
+PLANNER RESPONSE REPR
+======================================================================
+'{\n  "priority_concepts": ["色", "焦面", "谱"],\n  "primary_concept": "色",\n  "learning_objective": "Raise the learner\'s mastery of the Color (色) concept from 0.47% to at least 70% by developing a solid physical understanding of why objects such as clouds appear white and applying that knowledge to related questions.",\n  "pedagogical_strategy": "1. Deliver a concise micro‑lecture on light scattering and color perception. 2. Use interactive visual simulations to illustrate why clouds look white. 3. Conduct guided problem solving with the selected problem Pm_592047, providing immediate feedback and error analysis. 4. Follow up with short, spaced‑repetition quizzes on key points. 5. Summarize with a quick‑write reflection to consolidate learning.",\n  "selected_problems": ["Pm_592047"],\n  "justification": "The learner\'s mastery of Color is extremely low (0.47%) compared to the other concepts, making it the most urgent target. System priority and primary concept both identify Color as the focus. The chosen problem directly assesses the core misconception about cloud color, offering a diagnostic entry point. Improving this concept will lay a stronger foundation for the subsequent focal plane and spectrum topics."\n}'
+======================================================================
+
+======================================================================
+PLANNER PARSED DATA
+======================================================================
+{
+  "priority_concepts": [
+    "色",
+    "焦面",
+    "谱"
+  ],
+  "primary_concept": "色",
+  "learning_objective": "Raise the learner's mastery of the Color (色) concept from 0.47% to at least 70% by developing a solid physical understanding of why objects such as clouds appear white and applying that knowledge to related questions.",
+  "pedagogical_strategy": "1. Deliver a concise micro‑lecture on light scattering and color perception. 2. Use interactive visual simulations to illustrate why clouds look white. 3. Conduct guided problem solving with the selected problem Pm_592047, providing immediate feedback and error analysis. 4. Follow up with short, spaced‑repetition quizzes on key points. 5. Summarize with a quick‑write reflection to consolidate learning.",
+  "selected_problems": [
+    "Pm_592047"
+  ],
+  "justification": "The learner's mastery of Color is extremely low (0.47%) compared to the other concepts, making it the most urgent target. System priority and primary concept both identify Color as the focus. The chosen problem directly assesses the core misconception about cloud color, offering a diagnostic entry point. Improving this concept will lay a stronger foundation for the subsequent focal plane and spectrum topics."
+}
+======================================================================
+
+======================================================================
+PLANNER REQUIRED FIELD CHECK
+======================================================================
+priority_concepts: PRESENT
+primary_concept: PRESENT
+learning_objective: PRESENT
+pedagogical_strategy: PRESENT
+selected_problems: PRESENT
+justification: PRESENT
+======================================================================
+
+
+======================================================================
+PLANNER VALIDATED OUTPUT
+======================================================================
+{
+  "status": "success",
+  "student_id": "U_1005897",
+  "priority_concepts": [
+    "色",
+    "焦面",
+    "谱"
+  ],
+  "primary_concept": "色",
+  "learning_objective": "Raise the learner's mastery of the Color (色) concept from 0.47% to at least 70% by developing a solid physical understanding of why objects such as clouds appear white and applying that knowledge to related questions.",
+  "pedagogical_strategy": "1. Deliver a concise micro‑lecture on light scattering and color perception. 2. Use interactive visual simulations to illustrate why clouds look white. 3. Conduct guided problem solving with the selected problem Pm_592047, providing immediate feedback and error analysis. 4. Follow up with short, spaced‑repetition quizzes on key points. 5. Summarize with a quick‑write reflection to consolidate learning.",
+  "selected_problems": [
+    "Pm_592047"
+  ],
+  "justification": "The learner's mastery of Color is extremely low (0.47%) compared to the other concepts, making it the most urgent target. System priority and primary concept both identify Color as the focus. The chosen problem directly assesses the core misconception about cloud color, offering a diagnostic entry point. Improving this concept will lay a stronger foundation for the subsequent focal plane and spectrum topics."
+}
+======================================================================
+
+TUTOR CURRENT CYCLE BKT TARGET: K_色_物理学
+
+======================================================================
+RAW NVIDIA NIM TUTOR RESPONSE
+======================================================================
+{
+  "concepts": ["色", "焦面", "谱"],
+  "explanation": "Clouds look white because the tiny water droplets inside them scatter incoming sunlight. Sunlight contains all visible wavelengths (the spectrum). The droplets are much larger than these wavelengths, so they cause Mie scattering, which reflects all colors almost equally. When the scattered light contains a balanced mix of all wavelengths, our eyes perceive it as white. This differs from Rayleigh scattering, which preferentially scatters short wavelengths and makes the sky appear blue. The equal scattering of the full visible spectrum by cloud droplets is the physical reason for the white appearance.",
+  "key_points": [
+    "Sunlight is a mixture of all visible wavelengths, forming the visible spectrum.",
+    "Water droplets in clouds are larger than visible wavelengths, leading to Mie scattering.",
+    "Mie scattering reflects all wavelengths nearly equally, producing a balanced mix of colors.",
+    "Our eyes interpret a balanced mixture of all visible wavelengths as white light.",
+    "Rayleigh scattering, which favors short wavelengths, explains why the sky is blue, not clouds."
+  ],
+  "learning_check_question": "How does the size of cloud droplets cause the scattered sunlight to be perceived as white rather than a single color?"
+}
+======================================================================
+
+TUTOR VALIDATED OUTPUT
+======================================================================
+{
+  "concepts": [
+    "色",
+    "焦面",
+    "谱"
+  ],
+  "explanation": "Clouds look white because the tiny water droplets inside them scatter incoming sunlight. Sunlight contains all visible wavelengths (the spectrum). The droplets are much larger than these wavelengths, so they cause Mie scattering, which reflects all colors almost equally. When the scattered light contains a balanced mix of all wavelengths, our eyes perceive it as white. This differs from Rayleigh scattering, which preferentially scatters short wavelengths and makes the sky appear blue. The equal scattering of the full visible spectrum by cloud droplets is the physical reason for the white appearance.",
+  "key_points": [
+    "Sunlight is a mixture of all visible wavelengths, forming the visible spectrum.",
+    "Water droplets in clouds are larger than visible wavelengths, leading to Mie scattering.",
+    "Mie scattering reflects all wavelengths nearly equally, producing a balanced mix of colors.",
+    "Our eyes interpret a balanced mixture of all visible wavelengths as white light.",
+    "Rayleigh scattering, which favors short wavelengths, explains why the sky is blue, not clouds."
+  ],
+  "learning_check_question": "How does the size of cloud droplets cause the scattered sunlight to be perceived as white rather than a single color?"
+}
+======================================================================
+
+----------------------------------------------------------------------
+LEARNER INTERACTION
+----------------------------------------------------------------------
+Current question:
+How does the size of cloud droplets cause the scattered sunlight to be perceived as white rather than a single color?
+----------------------------------------------------------------------
+
+----------------------------------------------------------------------
+LEARNER INTERACTION
+----------------------------------------------------------------------
+Current question:
+How does the size of cloud droplets cause the scattered sunlight to be perceived as white rather than a single color?
+----------------------------------------------------------------------
+Learner answer received:
+Because a cloud droplet is much larger than the wavelength of visible light, it scatters light by Mie scattering, which is almost wavelength‑independent. All the colors in sunlight are scattered about equally, and the many successive scatterings in the many droplets mix them together, so the combined light looks white rather than a single hue.
+Question being evaluated:
+How does the size of cloud droplets cause the scattered sunlight to be perceived as white rather than a single color?
+Learner answer:
+Because a cloud droplet is much larger than the wavelength of visible light, it scatters light by Mie scattering, which is almost wavelength‑independent. All the colors in sunlight are scattered about equally, and the many successive scatterings in the many droplets mix them together, so the combined light looks white rather than a single hue.
+
+============================================================
+EVALUATOR AGENT
+============================================================
+
+Evaluator LLM attempt 1/2
+
+RAW EVALUATOR RESPONSE:
+{
+  "result": "correct",
+  "explanation": "The answer correctly explains that cloud droplets are much larger than visible wavelengths, causing Mie scattering which is nearly wavelength‑independent, so all colors are scattered equally and combine to appear white.",
+  "feedback": "Well done! You identified the key role of droplet size and the type of scattering (Mie) that leads to white clouds. Remember that when particles are much smaller than the wavelength, Rayleigh scattering dominates and gives the sky its blue color. Keep this distinction in mind for related questions.",
+  "evidence": {
+    "question": "How does the size of cloud droplets cause the scattered sunlight to be perceived as white rather than a single color?",
+    "learner_answer": "Because a cloud droplet is much larger than the wavelength of visible light, it scatters light by Mie scattering, which is almost wavelength‑independent. All the colors in sunlight are scattered about equally, and the many successive scatterings in the many droplets mix them together, so the combined light looks white rather than a single hue."
+  },
+  "next_step": "continue"
+}
+
+EVALUATION RESULT:
+{
+  "result": "correct",
+  "explanation": "The answer correctly explains that cloud droplets are much larger than visible wavelengths, causing Mie scattering which is nearly wavelength‑independent, so all colors are scattered equally and combine to appear white.",
+  "feedback": "Well done! You identified the key role of droplet size and the type of scattering (Mie) that leads to white clouds. Remember that when particles are much smaller than the wavelength, Rayleigh scattering dominates and gives the sky its blue color. Keep this distinction in mind for related questions.",
+  "evidence": {
+    "question": "How does the size of cloud droplets cause the scattered sunlight to be perceived as white rather than a single color?",
+    "learner_answer": "Because a cloud droplet is much larger than the wavelength of visible light, it scatters light by Mie scattering, which is almost wavelength‑independent. All the colors in sunlight are scattered about equally, and the many successive scatterings in the many droplets mix them together, so the combined light looks white rather than a single hue."
+  },
+  "next_step": "continue",
+  "status": "success"
+}
+
+================ NEO4J PERSISTENCE ================
+STUDENT ID: U_1005897
+CONCEPT ID: K_色_物理学
+MASTERY PERSISTED: 0.012111778323717057
+LEVEL PERSISTED: low
+====================================================
+
+
+================ BKT UPDATE ================
+CONCEPT: 色
+CONCEPT ID: K_色_物理学
+RESPONSE: 1.0
+MASTERY BEFORE: 0.004748794904670295
+POSTERIOR MASTERY: 0.011382178371355117
+MASTERY AFTER: 0.012111778323717057
+LEVEL: low
+NEO4J PERSISTED: True
+============================================
+
+
+============================================================
+EVALUATOR COMPLETED
+============================================================
+EVALUATION: correct
+NEXT STEP: continue
+COMPLETED ADAPTIVE CYCLE: 2
+CURRENT CONCEPT ID: K_色_物理学
+NEO4J PERSISTENCE: True
+============================================================
+
+
+======================================================================
+LANGGRAPH ROUTER
+======================================================================
+next_step from state:
+continue
+Completed adaptive cycles:
+2
+Routing decision:
+Evaluator → Sync Learner Context
+Starting another adaptive learning cycle...
+
+======================================================================
+LEARNER CONTEXT SYNCHRONIZATION
+======================================================================
+K_色_物理学: 0.012111778323717057
+
+Updated GraphRAG context:
+K_色_物理学: 0.012111778323717057
+K_焦面_物理学: 0.4790915557997326
+K_谱_物理学: 0.6368560026182682
+======================================================================
+
+======================================================================
+PLANNER LEARNER STATE
+======================================================================
+{
+  "source": "BKT",
+  "concepts": {
+    "K_色_物理学": {
+      "concept_id": "K_色_物理学",
+      "concept": "色",
+      "mastery": 0.012111778323717057,
+      "mastery_percentage": 1.21,
+      "level": "low"
+    }
+  },
+  "last_bkt_update": {
+    "concept_id": "K_色_物理学",
+    "concept": "色",
+    "result": "correct",
+    "response": 1.0,
+    "mastery_before": 0.004748794904670295,
+    "posterior_mastery": 0.011382178371355117,
+    "mastery_after": 0.012111778323717057,
+    "level_before": "low",
+    "level_after": "low",
+    "update_key": "campaign-6cd5ea0c-3ea8-45c9-9701-755cd96bd823:1:K_色_物理学",
+    "idempotent_replay": false,
+    "neo4j_persisted": true,
+    "neo4j_mastery": 0.012111778323717057
+  }
+}
+======================================================================
+
+======================================================================
+PLANNER CONCEPTS BEFORE PRIORITY
+======================================================================
+concept=色 | id=K_色_物理学 | mastery=0.012111778323717057
+concept=焦面 | id=K_焦面_物理学 | mastery=0.4790915557997326
+concept=谱 | id=K_谱_物理学 | mastery=0.6368560026182682
+======================================================================
+
+===== PLANNER PROBLEM SELECTION DEBUG =====
+concept=色 | concept_id=K_色_物理学 | mastery=0.012111778323717057 | problems_count=3 | problem_ids=['Pm_592047', 'Pm_3466782', 'Pm_488616']
+concept=焦面 | concept_id=K_焦面_物理学 | mastery=0.4790915557997326 | problems_count=1 | problem_ids=['Pm_3466799']
+concept=谱 | concept_id=K_谱_物理学 | mastery=0.6368560026182682 | problems_count=3 | problem_ids=['Pm_3466805', 'Pm_3466802', 'Pm_3466804']
+priority_concepts = ['色', '焦面', '谱']
+primary_concept = 色
+concepts_tied = False
+===========================================
+
+PLANNER SELECTED PROBLEMS = ['Pm_592047']
+
+
+======================================================================
+RAW PLANNER RESPONSE
+======================================================================
+{
+  "priority_concepts": ["色", "焦面", "谱"],
+  "primary_concept": "色",
+  "learning_objective": "提升学习者对光的散射与颜色形成机制的概念理解，使其能够解释自然现象（如云的白色）并在相关题目中正确运用颜色概念。",
+  "pedagogical_strategy": "采用情境导入 + 交互式模拟 + 目标导向练习的混合式教学。先通过日常现象（云的颜色）激发兴趣，随后使用可视化模拟展示瑞利散射与米散射的原理，结合简短讲解巩固概念，最后让学习者完成选定的多选题并进行即时反馈与错误分析，以促进迁移。",
+  "selected_problems": ["Pm_592047"],
+  "justification": "学习者在“色”概念的掌握度仅为1.21%，是所有概念中最低的，需优先提升。系统已将“色”设为主概念并选取了直接关联的云白色问题，能够提供针对性练习。通过情境引入和可视化实验，可帮助学习者建立直观的散射模型，随后通过选定题目进行应用检验，确保概念转化为可操作的知识。"
+}
+======================================================================
+
+======================================================================
+PLANNER RESPONSE REPR
+======================================================================
+'{\n  "priority_concepts": ["色", "焦面", "谱"],\n  "primary_concept": "色",\n  "learning_objective": "提升学习者对光的散射与颜色形成机制的概念理解，使其能够解释自然现象（如云的白色）并在相关题目中正确运用颜色概念。",\n  "pedagogical_strategy": "采用情境导入 + 交互式模拟 + 目标导向练习的混合式教学。先通过日常现象（云的颜色）激发兴趣，随后使用可视化模拟展示瑞利散射与米散射的原理，结合简短讲解巩固概念，最后让学习者完成选定的多选题并进行即时反馈与错误分析，以促进迁移。",\n  "selected_problems": ["Pm_592047"],\n  "justification": "学习者在“色”概念的掌握度仅为1.21%，是所有概念中最低的，需优先提升。系统已将“色”设为主概念并选取了直接关联的云白色问题，能够提供针对性练习。通过情境引入和可视化实验，可帮助学习者建立直观的散射模型，随后通过选定题目进行应用检验，确保概念转化为可操作的知识。"\n}'
+======================================================================
+
+======================================================================
+PLANNER PARSED DATA
+======================================================================
+{
+  "priority_concepts": [
+    "色",
+    "焦面",
+    "谱"
+  ],
+  "primary_concept": "色",
+  "learning_objective": "提升学习者对光的散射与颜色形成机制的概念理解，使其能够解释自然现象（如云的白色）并在相关题目中正确运用颜色概念。",
+  "pedagogical_strategy": "采用情境导入 + 交互式模拟 + 目标导向练习的混合式教学。先通过日常现象（云的颜色）激发兴趣，随后使用可视化模拟展示瑞利散射与米散射的原理，结合简短讲解巩固概念，最后让学习者完成选定的多选题并进行即时反馈与错误分析，以促进迁移。",
+  "selected_problems": [
+    "Pm_592047"
+  ],
+  "justification": "学习者在“色”概念的掌握度仅为1.21%，是所有概念中最低的，需优先提升。系统已将“色”设为主概念并选取了直接关联的云白色问题，能够提供针对性练习。通过情境引入和可视化实验，可帮助学习者建立直观的散射模型，随后通过选定题目进行应用检验，确保概念转化为可操作的知识。"
+}
+======================================================================
+
+======================================================================
+PLANNER REQUIRED FIELD CHECK
+======================================================================
+priority_concepts: PRESENT
+primary_concept: PRESENT
+learning_objective: PRESENT
+pedagogical_strategy: PRESENT
+selected_problems: PRESENT
+justification: PRESENT
+======================================================================
+
+
+======================================================================
+PLANNER VALIDATED OUTPUT
+======================================================================
+{
+  "status": "success",
+  "student_id": "U_1005897",
+  "priority_concepts": [
+    "色",
+    "焦面",
+    "谱"
+  ],
+  "primary_concept": "色",
+  "learning_objective": "提升学习者对光的散射与颜色形成机制的概念理解，使其能够解释自然现象（如云的白色）并在相关题目中正确运用颜色概念。",
+  "pedagogical_strategy": "采用情境导入 + 交互式模拟 + 目标导向练习的混合式教学。先通过日常现象（云的颜色）激发兴趣，随后使用可视化模拟展示瑞利散射与米散射的原理，结合简短讲解巩固概念，最后让学习者完成选定的多选题并进行即时反馈与错误分析，以促进迁移。",
+  "selected_problems": [
+    "Pm_592047"
+  ],
+  "justification": "学习者在“色”概念的掌握度仅为1.21%，是所有概念中最低的，需优先提升。系统已将“色”设为主概念并选取了直接关联的云白色问题，能够提供针对性练习。通过情境引入和可视化实验，可帮助学习者建立直观的散射模型，随后通过选定题目进行应用检验，确保概念转化为可操作的知识。"
+}
+======================================================================
+
+TUTOR CURRENT CYCLE BKT TARGET: K_色_物理学
+
+======================================================================
+RAW NVIDIA NIM TUTOR RESPONSE
+======================================================================
+{
+  "concepts": ["色", "焦面", "谱"],
+  "explanation": "Color (色) is defined by the mix of wavelengths in light. Sunlight entering a cloud encounters water droplets that are much larger than visible wavelengths, so the droplets scatter all wavelengths almost equally (Mie scattering). Because the scattered light contains the full visible spectrum, our eyes perceive the cloud as white. Rayleigh scattering, which favors short wavelengths, dominates only for particles much smaller than the wavelength and gives the sky its blue hue, not the cloud's color. The spectrum (谱) of the light emerging from the cloud therefore spans the entire visible range. In an imaging system or the eye, these scattered rays are brought together at the focal plane (焦面), where the white appearance is formed.",
+  "key_points": [
+    "Color (色) reflects the combination of wavelengths; white light includes all visible colors.",
+    "Cloud droplets cause Mie scattering, which redirects all wavelengths nearly equally.",
+    "Rayleigh scattering preferentially scatters short wavelengths, explaining a blue sky but not cloud color.",
+    "The spectrum (谱) of light from a cloud covers the full visible range, producing a white look.",
+    "The focal plane (焦面) is where scattered rays converge, allowing us to perceive the cloud’s color."
+  ],
+  "learning_check_question": "Why do clouds appear white instead of a single hue, and which scattering mechanism is primarily responsible for this effect?"
+}
+======================================================================
+
+TUTOR VALIDATED OUTPUT
+======================================================================
+{
+  "concepts": [
+    "色",
+    "焦面",
+    "谱"
+  ],
+  "explanation": "Color (色) is defined by the mix of wavelengths in light. Sunlight entering a cloud encounters water droplets that are much larger than visible wavelengths, so the droplets scatter all wavelengths almost equally (Mie scattering). Because the scattered light contains the full visible spectrum, our eyes perceive the cloud as white. Rayleigh scattering, which favors short wavelengths, dominates only for particles much smaller than the wavelength and gives the sky its blue hue, not the cloud's color. The spectrum (谱) of the light emerging from the cloud therefore spans the entire visible range. In an imaging system or the eye, these scattered rays are brought together at the focal plane (焦面), where the white appearance is formed.",
+  "key_points": [
+    "Color (色) reflects the combination of wavelengths; white light includes all visible colors.",
+    "Cloud droplets cause Mie scattering, which redirects all wavelengths nearly equally.",
+    "Rayleigh scattering preferentially scatters short wavelengths, explaining a blue sky but not cloud color.",
+    "The spectrum (谱) of light from a cloud covers the full visible range, producing a white look.",
+    "The focal plane (焦面) is where scattered rays converge, allowing us to perceive the cloud’s color."
+  ],
+  "learning_check_question": "Why do clouds appear white instead of a single hue, and which scattering mechanism is primarily responsible for this effect?"
+}
+======================================================================
+
+----------------------------------------------------------------------
+LEARNER INTERACTION
+----------------------------------------------------------------------
+Current question:
+Why do clouds appear white instead of a single hue, and which scattering mechanism is primarily responsible for this effect?
+----------------------------------------------------------------------
+
+Done: test/results/generation_evaluation.json

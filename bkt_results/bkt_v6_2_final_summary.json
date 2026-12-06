@@ -1,0 +1,233 @@
+{
+    "version": "BKT_V6.2",
+    "configuration": {
+        "lambda": 0.01,
+        "bounds": {
+            "L0": [
+                0.05,
+                0.95
+            ],
+            "T": [
+                0.01,
+                0.5
+            ],
+            "G": [
+                0.01,
+                0.5
+            ],
+            "S": [
+                0.01,
+                0.2
+            ]
+        },
+        "minimum_concept_observations": 100,
+        "minimum_concept_sequences": 20
+    },
+    "dataset": {
+        "total_rows": 243975,
+        "students": 4351,
+        "concepts": 2097,
+        "train_validation_rows": 195180,
+        "direct_train_validation_rows": 81931,
+        "direct_test_rows": 13156
+    },
+    "full_model": {
+        "global_parameters": {
+            "L0": 0.5523508098465829,
+            "T": 0.0323399334422664,
+            "G": 0.4744943502962616,
+            "S": 0.0507924041193617
+        },
+        "concept_specific_fits": 312
+    },
+    "direct_model": {
+        "global_parameters": {
+            "L0": 0.5731913394251669,
+            "T": 0.018662844367399876,
+            "G": 0.4441357369165177,
+            "S": 0.04847443614783805
+        },
+        "concept_specific_fits": 224
+    },
+    "propagation_parameter_correlations": [
+        {
+            "parameter": "L0",
+            "n_concepts": 312,
+            "spearman_rho": 0.0379272265895706,
+            "p_value": 0.5044658208202228
+        },
+        {
+            "parameter": "T",
+            "n_concepts": 312,
+            "spearman_rho": -0.15545792561405716,
+            "p_value": 0.005929387314001721
+        },
+        {
+            "parameter": "G",
+            "n_concepts": 312,
+            "spearman_rho": 0.220681990097624,
+            "p_value": 8.461221777913686e-05
+        },
+        {
+            "parameter": "S",
+            "n_concepts": 312,
+            "spearman_rho": 0.257938012308664,
+            "p_value": 3.909181126286291e-06
+        }
+    ],
+    "parameter_difference_summary": [
+        {
+            "parameter": "L0",
+            "n_matched_concepts": 224,
+            "mean_full_minus_direct": -0.017914759974160272,
+            "median_full_minus_direct": -0.0005531877246688355,
+            "mean_absolute_difference": 0.0541007382009954,
+            "median_absolute_difference": 0.015453584796378261
+        },
+        {
+            "parameter": "T",
+            "n_matched_concepts": 224,
+            "mean_full_minus_direct": -0.011408914664009744,
+            "median_full_minus_direct": 2.862293735361732e-17,
+            "mean_absolute_difference": 0.04901278709600069,
+            "median_absolute_difference": 0.008559243537183677
+        },
+        {
+            "parameter": "G",
+            "n_matched_concepts": 224,
+            "mean_full_minus_direct": 0.008308891715216522,
+            "median_full_minus_direct": 0.0003398997385857111,
+            "mean_absolute_difference": 0.029835507910559746,
+            "median_absolute_difference": 0.001027123795350443
+        },
+        {
+            "parameter": "S",
+            "n_matched_concepts": 224,
+            "mean_full_minus_direct": 0.01331481542144693,
+            "median_full_minus_direct": 0.0,
+            "mean_absolute_difference": 0.02298900035115745,
+            "median_absolute_difference": 0.0012475363417396995
+        }
+    ],
+    "same_direct_test_comparison": [
+        {
+            "model": "Full_BKT_parameters_direct_history",
+            "n": 13156,
+            "success_rate": 0.8913043478260869,
+            "AUC": 0.7440415417773426,
+            "LogLoss": 0.33451389942310616,
+            "Brier": 0.10227260598798568,
+            "Accuracy": 0.8637123745819398
+        },
+        {
+            "model": "Direct_only_BKT",
+            "n": 13156,
+            "success_rate": 0.8913043478260869,
+            "AUC": 0.7064183471312926,
+            "LogLoss": 0.3368572208420806,
+            "Brier": 0.10171908325705338,
+            "Accuracy": 0.882943143812709
+        }
+    ],
+    "matched_concepts_test_comparison": [
+        {
+            "model": "Full_BKT_matched_concepts",
+            "n": 7073,
+            "success_rate": 0.9171497243036901,
+            "AUC": 0.7954321612508293,
+            "LogLoss": 0.27862948943480714,
+            "Brier": 0.08117634502923425,
+            "Accuracy": 0.8996182666478156
+        },
+        {
+            "model": "Direct_BKT_matched_concepts",
+            "n": 7073,
+            "success_rate": 0.9171497243036901,
+            "AUC": 0.8326488892723751,
+            "LogLoss": 0.24309757326532916,
+            "Brier": 0.07383840895938856,
+            "Accuracy": 0.9025873038314718
+        }
+    ],
+    "split_half_stability": [
+        {
+            "data_type": "FULL",
+            "parameter": "L0",
+            "n_concepts_fitted_in_both_halves": 171,
+            "spearman_half0_half1": 0.8076378560075606,
+            "spearman_p_value": 1.2966314745846047e-40,
+            "mean_absolute_difference": 0.09802943265149242,
+            "median_absolute_difference": 0.06869329931646206
+        },
+        {
+            "data_type": "FULL",
+            "parameter": "T",
+            "n_concepts_fitted_in_both_halves": 171,
+            "spearman_half0_half1": 0.5331500863233676,
+            "spearman_p_value": 6.049395729529456e-14,
+            "mean_absolute_difference": 0.04826738944841853,
+            "median_absolute_difference": 0.0038258919765771122
+        },
+        {
+            "data_type": "FULL",
+            "parameter": "G",
+            "n_concepts_fitted_in_both_halves": 171,
+            "spearman_half0_half1": 0.5932619497836046,
+            "spearman_p_value": 1.2300352524197463e-17,
+            "mean_absolute_difference": 0.07507898861384864,
+            "median_absolute_difference": 0.038823785099090624
+        },
+        {
+            "data_type": "FULL",
+            "parameter": "S",
+            "n_concepts_fitted_in_both_halves": 171,
+            "spearman_half0_half1": 0.5317626623668102,
+            "spearman_p_value": 7.21897242630305e-14,
+            "mean_absolute_difference": 0.03910265768204047,
+            "median_absolute_difference": 0.028324890716260258
+        },
+        {
+            "data_type": "DIRECT",
+            "parameter": "L0",
+            "n_concepts_fitted_in_both_halves": 89,
+            "spearman_half0_half1": 0.8377453044022787,
+            "spearman_p_value": 1.3988260594185956e-24,
+            "mean_absolute_difference": 0.07123079982924219,
+            "median_absolute_difference": 0.04409605020434848
+        },
+        {
+            "data_type": "DIRECT",
+            "parameter": "T",
+            "n_concepts_fitted_in_both_halves": 89,
+            "spearman_half0_half1": 0.341639299311149,
+            "spearman_p_value": 0.0010505165813421851,
+            "mean_absolute_difference": 0.04041026850569913,
+            "median_absolute_difference": 0.021977466727220948
+        },
+        {
+            "data_type": "DIRECT",
+            "parameter": "G",
+            "n_concepts_fitted_in_both_halves": 89,
+            "spearman_half0_half1": 0.5940397799967756,
+            "spearman_p_value": 8.439633611746838e-10,
+            "mean_absolute_difference": 0.06384511961496313,
+            "median_absolute_difference": 0.027665770965138947
+        },
+        {
+            "data_type": "DIRECT",
+            "parameter": "S",
+            "n_concepts_fitted_in_both_halves": 89,
+            "spearman_half0_half1": 0.5661184836859647,
+            "spearman_p_value": 7.391567478838306e-09,
+            "mean_absolute_difference": 0.02627492372650314,
+            "median_absolute_difference": 0.009323539082527187
+        }
+    ],
+    "concept_source_support": {
+        "n_concepts": 1992,
+        "n_concepts_with_at_least_100_direct_rows": 224,
+        "n_concepts_propagated_dominant": 565,
+        "median_direct_ratio": 1.0,
+        "median_propagated_ratio": 0.0
+    }
+}

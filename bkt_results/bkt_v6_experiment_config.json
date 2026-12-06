@@ -1,0 +1,85 @@
+{
+    "version": "BKT_V6",
+    "input_path": "/kaggle/input/datasets/oussamaelbakri/dataset/bkt_interactions_v2.csv",
+    "rows": 243975,
+    "students": 4351,
+    "concepts": 2097,
+    "train_quantile": 0.7,
+    "validation_quantile": 0.8,
+    "train_boundary": "2020-08-17 16:17:38",
+    "validation_boundary": "2020-10-16 23:58:50.800000",
+    "min_concept_obs": 100,
+    "min_concept_students": 20,
+    "lambda_grid": [
+        0.001,
+        0.01,
+        0.1,
+        1.0
+    ],
+    "bound_configs": {
+        "standard": [
+            [
+                0.05,
+                0.95
+            ],
+            [
+                0.01,
+                0.5
+            ],
+            [
+                0.01,
+                0.3
+            ],
+            [
+                0.01,
+                0.1
+            ]
+        ],
+        "moderate": [
+            [
+                0.05,
+                0.95
+            ],
+            [
+                0.01,
+                0.5
+            ],
+            [
+                0.01,
+                0.4
+            ],
+            [
+                0.01,
+                0.15
+            ]
+        ],
+        "wide": [
+            [
+                0.05,
+                0.95
+            ],
+            [
+                0.01,
+                0.5
+            ],
+            [
+                0.01,
+                0.5
+            ],
+            [
+                0.01,
+                0.2
+            ]
+        ]
+    },
+    "selected_bounds": "wide",
+    "selected_lambda": 0.01,
+    "final_global_params": [
+        0.5524728645149388,
+        0.03232611464345503,
+        0.47443683621344734,
+        0.05081759797866489
+    ],
+    "n_concepts_specific": 312,
+    "ece": 0.020015686228533426
+}

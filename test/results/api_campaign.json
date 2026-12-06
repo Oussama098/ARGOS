@@ -1,0 +1,190 @@
+{
+  "runtime": {
+    "python": "3.11.0",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "timestamp": "2026-10-25 19:09:53"
+  },
+  "base_url": "http://127.0.0.1:8020",
+  "records": [
+    {
+      "id": "SETUP",
+      "name": "server health",
+      "observed": {
+        "status": "ok",
+        "service": "adaptive-learning-api",
+        "learner_state_store": "memory"
+      },
+      "passed": true
+    },
+    {
+      "id": "T01",
+      "name": "Création et consultation d'une session",
+      "expected": "201 + awaiting_answer + champs présents ; GET 200 identique",
+      "observed": {
+        "create_status": 201,
+        "status": "awaiting_answer",
+        "cycle": 0,
+        "question_length": 150,
+        "explanation_status": "success",
+        "recommendations": 1,
+        "get_status": 200,
+        "get_session_status": "awaiting_answer"
+      },
+      "passed": true,
+      "create_seconds": 27.747
+    },
+    {
+      "id": "T07",
+      "name": "Traitement d'un événement valide",
+      "expected": "200, cycle 0 -> 1, évaluation réussie de la question posée",
+      "observed": {
+        "status_code": 200,
+        "cycle": 1,
+        "evaluation_status": "success",
+        "result": "incorrect",
+        "evaluated_question_matches": true,
+        "decision": "continue",
+        "decision_reason": "weak_concepts_remaining",
+        "mastery": 0.0013868854857685773
+      },
+      "passed": true,
+      "seconds": 34.694,
+      "server_seconds": "34.6884"
+    },
+    {
+      "id": "T08",
+      "name": "Événement dupliqué (même identifiant, même contenu)",
+      "expected": "200, corps identique au premier traitement, cycle inchangé",
+      "observed": {
+        "status_code": 200,
+        "identical_body": true,
+        "cycle_after_replay": 1
+      },
+      "passed": true,
+      "seconds": 0.114,
+      "server_seconds": "0.0879"
+    },
+    {
+      "id": "T09",
+      "name": "Réutilisation conflictuelle d'un identifiant",
+      "expected": "409, cycle inchangé",
+      "observed": {
+        "status_code": 409,
+        "detail": "event_id was reused with different event data.",
+        "cycle_after": 1
+      },
+      "passed": true
+    },
+    {
+      "id": "T10",
+      "name": "Sessions inexistantes",
+      "expected": "404 (événement, consultation, réponse directe)",
+      "observed": {
+        "event": 404,
+        "get": 404,
+        "direct_response": 404
+      },
+      "passed": true
+    },
+    {
+      "id": "T11",
+      "name": "Sessions non disponibles (terminée)",
+      "expected": "2e réponse -> completed (max_cycles_reached) ; réponse directe 410 ; événement 409",
+      "observed": {
+        "second_answer_status": 200,
+        "session_status": "completed",
+        "cycle": 2,
+        "decision_reason": "max_cycles_reached",
+        "direct_response": 410,
+        "event_on_completed": 409
+      },
+      "passed": true
+    },
+    {
+      "id": "T12",
+      "name": "Vérification de l'identité de l'apprenant",
+      "expected": "422, session toujours en attente au cycle 0",
+      "observed": {
+        "status_code": 422,
+        "detail": "student_id does not match the session.",
+        "session_status": "awaiting_answer",
+        "cycle": 0
+      },
+      "passed": true
+    },
+    {
+      "id": "T13a",
+      "name": "5 événements distincts simultanés sur une même session",
+      "expected": "exactement 1 x 200 et 4 x 409 ; cycle 0 -> 1",
+      "observed": {
+        "status_codes": [
+          200,
+          409,
+          409,
+          409,
+          409
+        ],
+        "cycle_after": 1
+      },
+      "passed": true,
+      "seconds": [
+        42.497,
+        42.553,
+        42.741,
+        42.618,
+        42.482
+      ]
+    },
+    {
+      "id": "T13b",
+      "name": "5 copies simultanées du même événement",
+      "expected": "au moins 1 x 200, les autres 409 (en cours) ou 200 (cache) avec corps identique ; une seule évaluation (cycle 0 -> 1)",
+      "observed": {
+        "status_codes": [
+          200,
+          409,
+          409,
+          409,
+          409
+        ],
+        "identical_200_bodies": true,
+        "cycle_after": 1
+      },
+      "passed": true,
+      "seconds": [
+        0.246,
+        0.291,
+        32.194,
+        0.233,
+        0.212
+      ]
+    },
+    {
+      "id": "T13c",
+      "name": "Événement périmé (réponse à la question d'un cycle passé)",
+      "expected": "409 « stale event », session inchangée",
+      "observed": {
+        "status_code": 409,
+        "detail": "Stale event: it answers the question of cycle 0, but the session is at cycle 1.",
+        "cycle_before": 1,
+        "cycle_after": 1,
+        "status_after": "awaiting_answer"
+      },
+      "passed": true
+    },
+    {
+      "id": "T15",
+      "name": "Validation des entrées",
+      "expected": "422 (champ inconnu, réponse vide, type inconnu, cycle absent, identifiant vide) ; 404 (apprenant sans contexte)",
+      "observed": {
+        "extra_field": 422,
+        "blank_answer": 422,
+        "unknown_event_type": 422,
+        "missing_cycle": 422,
+        "blank_student_id": 422,
+        "unknown_student": 404
+      },
+      "passed": true
+    }
+  ]
+}

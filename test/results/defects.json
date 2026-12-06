@@ -1,0 +1,18 @@
+{
+  "defects": [
+    {
+      "id": "D1",
+      "found_by": "T13a (test/campaign/test_api_campaign.py)",
+      "scenario": "5 distinct question_answered events sent simultaneously to the same session (LEARNING_MAX_CYCLES=2)",
+      "expected": "exactly 1 x 200 and 4 x 409, cycle 0 -> 1",
+      "observed_before_fix": {
+        "status_codes": [200, 200, 409, 409, 409],
+        "cycle_after": 2,
+        "client_seconds": [21.529, 30.752, 30.514, 30.772, 30.872]
+      },
+      "root_cause": "The session lock serialises the events, but after the first answer is evaluated the session waits for the NEXT question; the second queued event is then accepted and its answer is applied to a question it was not written for. Events did not identify the question they answer.",
+      "fix": "payload.cycle made mandatory; the handler rejects an event whose cycle differs from the session cycle (StaleEventError -> HTTP 409).",
+      "verified_by": ["T13a (1 x 200, 4 x 409, cycle 0 -> 1)", "T13c (stale event -> 409)", "T15 (missing cycle -> 422)"]
+    }
+  ]
+}
